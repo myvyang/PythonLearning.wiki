@@ -1,8 +1,8 @@
 ### 学习材料
 
-1. https://crossincode.com/course/lesson_list/
-2. https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000
-3. Python简明教程
+1. 编程教室： https://crossincode.com/course/lesson_list/ 可以一边学一遍在线写代码。
+2. 廖雪峰： https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000 用人话讲。
+3. Python简明教程：https://woodpecker.org.cn/abyteofpython_cn/chinese/ 比较系统。
 
 ### 学习内容
 
