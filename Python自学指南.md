@@ -4,6 +4,11 @@
 2. 廖雪峰： https://www.liaoxuefeng.com/wiki/0014316089557264a6b348958f449949df42a6d3a2e542c000 用人话讲。
 3. Python简明教程：https://woodpecker.org.cn/abyteofpython_cn/chinese/ 比较系统。
 
+### 学习工具
+
+1. 强烈推荐微软的 VSCode https://code.visualstudio.com/
+2. python自带的编辑器垃圾，且python是动态语言，没有编辑器的语法检查的话查错很麻烦，而python又对代码缩进强制要求，强烈建议使用一款好的编辑器，VSCode就各方面都很不错。
+
 ### 学习内容
 
 1. Python语法。
